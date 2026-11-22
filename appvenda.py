@@ -6,7 +6,18 @@ catalogo = {
 
 carrinho = {}
 
-#Exibir catalogo Antonio Salatiel
+#Exibir catalogo Satan.
+
+def mostrar_produtos():
+    print("\n" + "=" * 35)
+    print("       CATÁLOGO DE PRODUTOS")
+    print("=" * 35)
+
+    for produto, preco in catalogo.items():
+        print(f"{produto.capitalize():<20} R$ {preco:.2f}")
+
+    print("=" * 35)
+
 #Adicionar ao carrinho # Thyago Silva
 #Soma dos valores Eduardo Moraes
 def somar_valores(carrinho):
